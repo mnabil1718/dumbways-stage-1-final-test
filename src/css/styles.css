@@ -4,3 +4,16 @@
 @theme {
   --font-mono: "JetBrains Mono", monospace; 
 }
+
+#carousel::-webkit-scrollbar {
+display: none
+}
+
+#marquee {
+  animation: marquee 20s infinite linear;
+}
+
+@keyframes marquee {
+  from {translate: 0;}
+  to {translate: -100%;}
+}
