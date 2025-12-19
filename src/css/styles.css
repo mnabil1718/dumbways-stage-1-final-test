@@ -10,10 +10,10 @@ display: none
 }
 
 #marquee {
-  animation: marquee 20s infinite linear;
+  animation: marquee 28s infinite linear;
 }
 
 @keyframes marquee {
-  from {translate: 0;}
-  to {translate: -100%;}
+  from {translate: -100%;}
+  to {translate: 0;}
 }

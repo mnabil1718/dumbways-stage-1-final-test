@@ -7,11 +7,93 @@
     <title>Muhammad Nabil - Fullstack Developer</title>
   </head>
   <body
-    class="relative font-mono text-sm bg-white text-slate-500 transition-colors duration-300"
+    class="relative font-mono text-sm bg-white text-slate-600 transition-colors duration-300"
   >
+    <!-- MOBILE NAV -->
+    <nav
+      id="mobile-nav"
+      class="fixed text-base top-0 right-0 z-40 w-[70vw] h-screen bg-white border-l border-slate-200 px-8 py-5 rounded-tl-2xl rounded-bl-2xl md:hidden translate-x-full transition-all duration-300 ease-out"
+    >
+      <div class="flex justify-end mb-12">
+        <!-- HEADER -->
+        <button id="mobile-toggle" class="hover:text-slate-900 cursor-pointer">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M6 18 18 6M6 6l12 12"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <ul class="flex flex-col space-y-7">
+        <li><a href="" class="hover:text-slate-900">Tech Stacks</a></li>
+        <li><a href="" class="hover:text-slate-900">Experience</a></li>
+        <li><a href="" class="hover:text-slate-900">Projects</a></li>
+        <li>
+          <a
+            href=""
+            class="flex justify-center mb-3 bg-linear-to-r from-indigo-400 to-indigo-500 hover:from-indigo-400 hover:to-indigo-400 transition-all duration-200 ease-in-out text-white font-medium items-center gap-1 px-4 py-2 rounded-full"
+            ><i>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-4"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
+                />
+              </svg>
+            </i>
+            Email me</a
+          >
+          <a
+            href=""
+            class="flex justify-center items-center gap-1 px-4 py-2 rounded-full bg-slate-100 hover:text-slate-900 font-medium border border-slate-300 hover:border-slate-400"
+            ><i>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-4"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+                />
+              </svg>
+            </i>
+            Download resume</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <!-- BLACK OVERLAY -->
+    <div
+      id="overlay"
+      class="fixed z-30 inset-0 bg-black/50 opacity-0 pointer-events-none transition-opacity duration-300"
+    ></div>
+
     <!-- NAVBAR -->
     <nav
-      class="sticky z-10 top-0 text-[13px] font-medium border-b border-slate-200 text-slate-500 bg-background/90 backdrop-blur-xl supports-backdrop-filter:bg-background/90"
+      class="sticky z-20 top-0 text-[13px] font-medium border-b border-slate-200 text-slate-500 bg-background/90 backdrop-blur-xl supports-backdrop-filter:bg-background/90"
     >
       <!-- DESKTOP NAV -->
       <div id="desktop-nav" class="max-w-6xl mx-auto px-5 md:px-4 py-5">
@@ -123,88 +205,6 @@
       </div>
     </nav>
 
-    <!-- MOBILE NAV -->
-    <nav
-      id="mobile-nav"
-      class="fixed text-base top-0 right-0 z-30 w-[70vw] h-screen bg-white border-l border-slate-200 px-8 py-5 rounded-tl-2xl rounded-bl-2xl md:hidden translate-x-full transition-all duration-300 ease-out"
-    >
-      <div class="flex justify-end mb-12">
-        <!-- HEADER -->
-        <button id="mobile-toggle" class="hover:text-slate-900 cursor-pointer">
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke-width="1.5"
-            stroke="currentColor"
-            class="size-6"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="M6 18 18 6M6 6l12 12"
-            />
-          </svg>
-        </button>
-      </div>
-
-      <ul class="flex flex-col space-y-7">
-        <li><a href="" class="hover:text-slate-900">Tech Stacks</a></li>
-        <li><a href="" class="hover:text-slate-900">Experience</a></li>
-        <li><a href="" class="hover:text-slate-900">Projects</a></li>
-        <li>
-          <a
-            href=""
-            class="flex justify-center mb-3 bg-linear-to-r from-indigo-400 to-indigo-500 hover:from-indigo-400 hover:to-indigo-400 transition-all duration-200 ease-in-out text-white font-medium items-center gap-1 px-4 py-2 rounded-full"
-            ><i>
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                class="size-4"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
-                />
-              </svg>
-            </i>
-            Email me</a
-          >
-          <a
-            href=""
-            class="flex justify-center items-center gap-1 px-4 py-2 rounded-full bg-slate-100 hover:text-slate-900 font-medium border border-slate-300 hover:border-slate-400"
-            ><i>
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                class="size-4"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
-                />
-              </svg>
-            </i>
-            Download resume</a
-          >
-        </li>
-      </ul>
-    </nav>
-
-    <!-- BLACK OVERLAY -->
-    <div
-      id="overlay"
-      class="fixed z-20 inset-0 bg-black/50 opacity-0 pointer-events-none transition-opacity duration-300"
-    ></div>
-
     <main class="max-w-6xl p-7 mx-auto">
       <!-- HEADER -->
       <header
@@ -277,7 +277,7 @@
         </div>
       </header>
 
-      <section id="tech-stack">
+      <section id="tech-stack" class="mb-32">
         <h2 class="text-2xl font-bold tracking-tight text-slate-700 mb-12">
           Tech-stack & Tools
         </h2>
@@ -644,6 +644,478 @@
             </li>
           </ul>
         </div>
+      </section>
+
+      <section id="work" class="mb-32">
+        <h2 class="text-2xl font-bold tracking-tight text-slate-700 mb-12">
+          Work Experiences
+        </h2>
+        <ul class="flex flex-col gap-20">
+          <!-- UPWORK -->
+          <li class="flex gap-5 flex-col md:flex-row">
+            <img
+              src="/src/assets/upwork.png"
+              alt="Upwork"
+              srcset=""
+              class="w-16 h-16"
+            />
+            <div class="flex-1">
+              <h3 class="text-lg font-bold">Upwork</h3>
+              <div
+                class="flex flex-col md:flex-row justify-between text-gray-500 text-sm mb-5"
+              >
+                <p>Freelance Web Developer</p>
+                <p>Jun 2024 - Present</p>
+              </div>
+              <ul class="text-sm list-disc list-inside space-y-2 mb-4">
+                <li>Develop portfolio websites for client using wordpress</li>
+                <li>
+                  Develop custom blogs and e-commerce with Next.js & Laravel
+                </li>
+                <li>Deploy websites to VPS or managed services like Vercel</li>
+                <li>
+                  Bugfixing & feature enhancement on existing client's websites
+                </li>
+              </ul>
+              <ul class="flex flex-wrap gap-2 items-center text-xs font-medium">
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Wordpress</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Next.js</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Laravel</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">React.js</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">MySQL</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Vercel</li>
+              </ul>
+            </div>
+          </li>
+          <!-- ZAFIRAGLOW -->
+          <li class="flex gap-5 flex-col md:flex-row">
+            <img
+              src="/src/assets/zafiraglow.png"
+              alt="ZafiraGlow"
+              srcset=""
+              class="w-16 h-16"
+            />
+            <div class="flex-1">
+              <h3 class="text-lg font-bold">ZafiraGlow</h3>
+              <div
+                class="flex flex-col md:flex-row justify-between text-gray-500 text-sm mb-5"
+              >
+                <p>Digital Marketer</p>
+                <p>Dec 2023 - Jun 2024</p>
+              </div>
+              <ul class="text-sm list-disc list-inside space-y-2 mb-4">
+                <li>Develop e-commerce site using wordpress</li>
+                <li>Improve site performance & SEO best practices</li>
+                <li>
+                  Develop digital marketing & content marketing strategies
+                </li>
+                <li>
+                  Implement marketing strategies using Meta Ads & Google Ads
+                </li>
+              </ul>
+              <ul class="flex flex-wrap gap-2 items-center text-xs font-medium">
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Wordpress</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">SEO</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Meta Ads</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">
+                  Google AdWord
+                </li>
+              </ul>
+            </div>
+          </li>
+          <!-- TINGKATIN FREELANCE -->
+          <li class="flex gap-5 flex-col md:flex-row">
+            <img
+              src="/src/assets/tingkatin.jpg"
+              alt="Tingkatin.co"
+              srcset=""
+              class="w-16 h-16"
+            />
+            <div class="flex-1">
+              <h3 class="text-lg font-bold">Tingkatin.co</h3>
+              <div
+                class="flex flex-col md:flex-row justify-between text-gray-500 text-sm mb-5"
+              >
+                <p>Freelance Wordpress Developer</p>
+                <p>Jan 2022 - Dec 2022</p>
+              </div>
+              <ul class="text-sm list-disc list-inside space-y-2 mb-4">
+                <li>
+                  Develop portfolio & blog websites using wordpress for clients
+                </li>
+                <li>Feature enhancement on existing wordpress sites</li>
+                <li>Deploy wordpress sites using cpanel admin console</li>
+                <li>Implement UI fixes on deployed client's wordpress sites</li>
+              </ul>
+              <ul class="flex flex-wrap gap-2 items-center text-xs font-medium">
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Wordpress</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Cpanel</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">PHP</li>
+              </ul>
+            </div>
+          </li>
+          <!-- TINGKATIN INTERN -->
+          <li class="flex gap-5 flex-col md:flex-row">
+            <img
+              src="/src/assets/tingkatin.jpg"
+              alt="Tingkatin.co"
+              srcset=""
+              class="w-16 h-16"
+            />
+            <div class="flex-1">
+              <h3 class="text-lg font-bold">Tingkatin.co</h3>
+              <div
+                class="flex flex-col md:flex-row justify-between text-gray-500 text-sm mb-5"
+              >
+                <p>Intern Staff</p>
+                <p>Jun 2021 - Nov 2021</p>
+              </div>
+              <ul class="text-sm list-disc list-inside space-y-2 mb-4">
+                <li>Copywriting internal wordpress blog</li>
+                <li>
+                  Help creating documentation and client's requirement for
+                  incoming project
+                </li>
+                <li>Design posters for company's event & instagram contents</li>
+              </ul>
+              <ul class="flex flex-wrap gap-2 items-center text-xs font-medium">
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Wordpress</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Canva</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">
+                  Microsoft Word
+                </li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" class="mb-32">
+        <h2 class="text-2xl font-bold tracking-tight text-slate-700 mb-12">
+          Projects
+        </h2>
+        <ul class="grid md:grid-cols-2 gap-8">
+          <!-- TAZKIA -->
+          <li
+            class="bg-white rounded-xl overflow-hidden group border border-slate-50 hover:border-slate-200 transition-colors duration-500 ease-out"
+          >
+            <div
+              class="relative h-52 flex items-center justify-center bg-slate-100"
+            >
+              <img
+                src="/src/assets/tazkia.jpg"
+                alt="LPPM Tazkia"
+                class="w-full h-full object-contain grayscale group-hover:grayscale-0 transition-all duration-500 ease-out"
+              />
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-semibold text-xl mb-3">Tazkia Publication</h3>
+              <p class="text-slate-600 text-sm mb-4">
+                Digital platform to publish & fund publications among academia
+                in Tazkia University.
+              </p>
+              <ul
+                class="flex flex-wrap gap-2 items-center text-xs font-medium mb-6"
+              >
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Laravel</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Breeze</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">MySQL</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">VPS</li>
+              </ul>
+              <div class="flex gap-3">
+                <span
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-gray-500"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-github-icon lucide-github w-5 h-5 mr-1.5"
+                    >
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                      />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </i>
+                  Private
+                </span>
+                <a
+                  href="https://lppm.tazkia.ac.id"
+                  target="_blank"
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-indigo-600 hover:text-indigo-400 transition-colors"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="size-5 mr-2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                      />
+                    </svg>
+                  </i>
+                  Visit site
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <!-- BORNEO COCO -->
+          <li
+            class="bg-white rounded-xl overflow-hidden group border border-slate-50 hover:border-slate-200 transition-colors duration-500 ease-out"
+          >
+            <div
+              class="relative h-52 flex items-center justify-center bg-slate-100"
+            >
+              <img
+                src="/src/assets/borneo.jpg"
+                alt="Borneo Coco Indonesia"
+                class="w-full h-full object-contain grayscale group-hover:grayscale-0 transition-all duration-500 ease-out"
+              />
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-semibold text-xl mb-3">Borneo Coco Indonesia</h3>
+              <p class="text-slate-600 text-sm mb-4">
+                Profile Website for Borneo Coco Indonesia, local SME producing
+                coconut bristle & fiber for export.
+              </p>
+              <ul
+                class="flex flex-wrap gap-2 items-center text-xs font-medium mb-6"
+              >
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Next.js</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">React.js</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">
+                  Framer motion
+                </li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Vercel</li>
+              </ul>
+              <div class="flex gap-3">
+                <span
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-gray-500"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-github-icon lucide-github w-5 h-5 mr-1.5"
+                    >
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                      />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </i>
+                  Private
+                </span>
+                <a
+                  href="https://borneo-coco.vercel.app"
+                  target="_blank"
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-indigo-600 hover:text-indigo-400 transition-colors"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="size-5 mr-2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                      />
+                    </svg>
+                  </i>
+                  Visit site
+                </a>
+              </div>
+            </div>
+          </li>
+
+          <!-- COCO NET -->
+          <li
+            class="bg-white rounded-xl overflow-hidden group border border-slate-50 hover:border-slate-200 transition-colors duration-500 ease-out"
+          >
+            <div
+              class="relative h-52 flex items-center justify-center bg-slate-100"
+            >
+              <img
+                src="/src/assets/coconet.jpg"
+                alt="Borneo Coco Indonesia"
+                class="w-full h-full object-contain grayscale group-hover:grayscale-0 transition-all duration-500 ease-out"
+              />
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-semibold text-xl mb-3">
+                CocoNET: A TFLite Cocoa Maturity Detection App
+              </h3>
+              <p class="text-slate-600 text-sm mb-4">
+                Flutter app to help beginner gardener & farmer to detect cocoa
+                maturity level in real-time by using camera phone.
+              </p>
+              <ul
+                class="flex flex-wrap gap-2 items-center text-xs font-medium mb-6"
+              >
+                <li class="bg-slate-100 py-1 px-3 rounded-full">
+                  Tensorflow Lite
+                </li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Flutter</li>
+              </ul>
+              <div class="flex gap-3">
+                <a
+                  href="https://github.com/mnabil1718/flutter_coconut_tflite"
+                  target="_blank"
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-indigo-600 hover:text-indigo-400 transition-colors"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-github-icon lucide-github w-5 h-5 mr-1.5"
+                    >
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                      />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </i>
+                  View Code
+                </a>
+                <span
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-gray-500"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="size-5 mr-2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                      />
+                    </svg>
+                  </i>
+                  Unavailable
+                </span>
+              </div>
+            </div>
+          </li>
+
+          <!-- Halalku -->
+          <li
+            class="bg-white rounded-xl overflow-hidden group border border-slate-50 hover:border-slate-200 transition-colors duration-500 ease-out"
+          >
+            <div
+              class="relative h-52 flex items-center justify-center bg-slate-100"
+            >
+              <img
+                src="/src/assets/halalku.jpg"
+                alt="Borneo Coco Indonesia"
+                class="w-full h-full object-contain grayscale group-hover:grayscale-0 transition-all duration-500 ease-out"
+              />
+            </div>
+            <div class="p-6 md:p-8">
+              <h3 class="font-semibold text-xl mb-3">Halalku.id</h3>
+              <p class="text-slate-600 text-sm mb-4">
+                Nearest halal destination & mosque search platform. Uses fuzzy
+                search using fuzzy.js and Strapi CMS backend.
+              </p>
+              <ul
+                class="flex flex-wrap gap-2 items-center text-xs font-medium mb-6"
+              >
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Fuzzy.js</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Next.js</li>
+                <li class="bg-slate-100 py-1 px-3 rounded-full">Strapi</li>
+              </ul>
+              <div class="flex gap-3">
+                <a
+                  href="https://github.com/mnabil1718/halalku"
+                  target="_blank"
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-indigo-600 hover:text-indigo-400 transition-colors"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-github-icon lucide-github w-5 h-5 mr-1.5"
+                    >
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+                      />
+                      <path d="M9 18c-4.51 2-5-2-7-2" />
+                    </svg>
+                  </i>
+                  View Code
+                </a>
+                <a
+                  href="https://halalku.vercel.app"
+                  target="_blank"
+                  class="inline-flex items-center px-3 py-1.5 text-xs text-indigo-600 hover:text-indigo-400 transition-colors"
+                >
+                  <i>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke-width="1.5"
+                      stroke="currentColor"
+                      class="size-5 mr-2"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                      />
+                    </svg>
+                  </i>
+                  Visit site
+                </a>
+              </div>
+            </div>
+          </li>
+        </ul>
       </section>
     </main>
 
