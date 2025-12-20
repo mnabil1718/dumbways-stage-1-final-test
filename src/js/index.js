@@ -3,22 +3,29 @@ const mobileNav = document.getElementById('mobile-nav');
 const navbarToggle = document.getElementById('navbar-toggle');
 const mobileToggle = document.getElementById('mobile-toggle');
 const technologies = document.getElementById("technologies");
+const themeToggle = document.getElementById("theme-toggle");
 
 function openMobileNav() {
-  document.body.style.overflow = 'hidden';
+  document.documentElement.style.overflow = 'hidden';
   overlay.classList.remove('opacity-0', 'pointer-events-none');
   mobileNav.classList.remove('translate-x-full');
 }
 
 function closeMobileNav() {
-  document.body.style.overflow = 'auto';
+  document.documentElement.style.overflow = '';
   overlay.classList.add('opacity-0', 'pointer-events-none');
   mobileNav.classList.add('translate-x-full');
+}
+
+function themeToggleHandler() {
+  const isDark = document.documentElement.classList.toggle("dark");
+  localStorage.setItem("theme", isDark ? "dark" : "light");
 }
 
 
 navbarToggle.addEventListener('click', openMobileNav);
 mobileToggle.addEventListener('click', closeMobileNav);
+themeToggle.addEventListener("click", themeToggleHandler);
 
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', (e) => {
