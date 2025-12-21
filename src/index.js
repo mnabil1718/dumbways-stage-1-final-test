@@ -2,7 +2,7 @@ import hbs from "hbs";
 import path from "path";
 import express from 'express';
 import { fileURLToPath } from "url";
-import compression from "compression";
+
 import { downloadFileHandler, getIndexPageHandler } from "./handlers.js";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -23,9 +23,9 @@ app.use(function (req, res, next) {
 });
 
 app.set('view engine', 'hbs');
-app.set("views", path.join(__dirname, "src", "views"));
+app.set("views", path.join(__dirname, "views"));
 
-app.use("/static", express.static(path.join(__dirname, "src", "public")));
+app.use("/static", express.static(path.join(__dirname, "public")));
 
 
 app.get("/download/:filename", downloadFileHandler);
