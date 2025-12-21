@@ -60,11 +60,11 @@ function type(text, container, caret, speed = 120) {
 
 
 
-setTimeout(() => type(headline, headlineContainer, headlineCaret, 50), 2000);
-setTimeout(() => type(subtitle, subtitleContainer, subtitleCaret, 40), 2900);
+setTimeout(() => type(headline, headlineContainer, headlineCaret, 50), 1500);
+setTimeout(() => type(subtitle, subtitleContainer, subtitleCaret, 40), 2300);
 setTimeout(() => {
   document.querySelectorAll('.reveal-hero').forEach(el => el.classList.remove('reveal-hero', 'opacity-0'));
-}, 4000);
+}, 3400);
 
 
 // .reveal observer
