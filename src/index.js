@@ -16,6 +16,17 @@ app.set('view engine', 'hbs');
 app.set("views", "src/views");
 app.use("/static", express.static("src/public"));
 
+app.get("/download/:filename", (req, res) => {
+  const filename = req.params.filename;
+  const filePath = path.join(__dirname, 'public', 'assets', filename);
+  res.download(filePath, filename, (err) => {
+    if (err) {
+      console.error('Error downloading file:', err);
+      res.status(404).send('File not found');
+    }
+  });
+});
+
 app.get("/", (req, res) => {
   const nav = [
     { href: "#tech-stack", label: "Tech Stacks" },
