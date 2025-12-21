@@ -1,0 +1,41 @@
+      <!-- TECH -->
+      <section id="tech-stack" class="mb-32">
+        <h2
+          data-type="true"
+          data-text="Tech-stack & Tools"
+          class="reveal text-2xl font-bold tracking-tight text-slate-700 dark:text-slate-200 mb-12"
+        >
+          <span id="type-container"></span>
+          <div
+            id="caret"
+            class="invisible inline-block w-4 h-1.5 animate-caret align-bottom bg-slate-700 dark:bg-slate-200"
+            aria-hidden="true"
+          ></div>
+        </h2>
+        <div id="carousel" class="reveal swiper tech-swiper relative">
+          <div
+            class="absolute z-10 top-0 left-0 w-24 inset-y-0 bg-linear-to-r from-white dark:from-slate-900 to-transparent transition-colors duration-300"
+          ></div>
+
+          <div
+            class="absolute z-10 top-0 right-0 w-24 inset-y-0 bg-linear-to-l from-white dark:from-slate-900 to-transparent transition-colors duration-300"
+          ></div>
+
+          <!-- INIT LIST -->
+          <ul id="marquee" class="swiper-wrapper">
+          {{#each tech}}
+            <li class="swiper-slide w-20! group dark:hover:text-white">
+              <a href="{{this.href}}" target="_blank" class="flex flex-col items-center gap-2">
+                <div class="p-2 rounded-lg h-14 w-14 bg-white dark:bg-slate-800 transition-colors duration-300">
+                  <img src="{{this.img}}" alt="{{this.name}}" class="object-contain w-full h-full md:grayscale group-hover:grayscale-0 transition-colors duration-200 ease-out" />
+                </div>
+                <span class="text-slate-400 dark:text-slate-400 group-hover:text-slate-900 dark:group-hover:text-white transition-colors duration-200 ease-out">
+                  {{this.name}}
+                </span>
+              </a>
+            </li>
+          {{/each}}
+          </ul>
+
+        </div>
+      </section>

@@ -1,7 +1,38 @@
 {
+  "name": "stage-1-final-test",
+  "version": "1.0.0",
+  "description": "express js portfolio page",
+  "keywords": [
+    "final-test",
+    "tailwindcss",
+    "js"
+  ],
+  "homepage": "https://github.com/mnabil1718/dumbways-stage-1-final-test#readme",
+  "bugs": {
+    "url": "https://github.com/mnabil1718/dumbways-stage-1-final-test/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mnabil1718/dumbways-stage-1-final-test.git"
+  },
+  "license": "ISC",
+  "author": "mnabil1718@gmail.com",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "npx @tailwindcss/cli --i ./src/public/css/styles.css --o ./src/public/css/output.css",
+    "build:css:dev": "npx @tailwindcss/cli --i ./src/public/css/styles.css --o ./src/public/css/output.css --watch",
+    "start:dev": "nodemon ./src/index.js"
+  },
   "dependencies": {
     "@tailwindcss/cli": "^4.1.18",
+    "express": "^5.2.1",
+    "hbs": "^4.2.0",
     "swiper": "^12.0.3",
     "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
   }
 }
