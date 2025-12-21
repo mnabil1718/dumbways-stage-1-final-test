@@ -27,6 +27,7 @@
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.1.18",
+    "compression": "^1.8.1",
     "express": "^5.2.1",
     "hbs": "^4.2.0",
     "swiper": "^12.0.3",
