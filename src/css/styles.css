@@ -6,20 +6,126 @@
   --font-mono: "JetBrains Mono", monospace; 
 }
 
-/* #carousel::-webkit-scrollbar {
-display: none
-} */
-
-/* #marquee {
-  animation: marquee 28s infinite linear;
-} */
-
-/* @keyframes marquee {
-  from {translate: -100%;}
-  to {translate: 0;}
-} */
-
 @layer utilities {
+
+  @keyframes border {
+    to {
+      --border-angle: 360deg;
+    }
+  }
+
+  .animate-border {
+    animation: border 2s linear infinite;
+  }
+
+  .animate-border-project {
+    animation: border 4s linear infinite;
+  }
+
+  .dark .primary-btn {
+    background:
+      linear-gradient(
+        90deg,
+        oklch(44.3% 0.11 240.79),
+        oklch(50% 0.134 242.749)
+      ) padding-box;
+  }
+
+  .dark .primary-btn:hover {
+    background:
+      linear-gradient(
+        90deg,
+        oklch(44.3% 0.11 240.79),
+        oklch(50% 0.134 242.749)
+      ) padding-box,
+      conic-gradient(
+        from var(--border-angle),
+        oklch(58.8% 0.158 241.966 / 0.48) 80%, /* 500 */
+        oklch(82.8% 0.111 230.318) 86%, /* 300 */
+        oklch(95.1% 0.026 236.824) 90%, /* 100 */
+        oklch(82.8% 0.111 230.318) 94%, /* 300 */
+        oklch(58.8% 0.158 241.966)      /* 500 */
+      ) border-box;
+  }
+
+  .primary-btn {
+    background:
+      linear-gradient(
+        90deg,
+        oklch(58.5% 0.233 277.117),
+        oklch(67.3% 0.182 276.935)
+      ) padding-box;
+  }
+
+  .primary-btn:hover {
+    background:
+      linear-gradient(
+        90deg,
+        oklch(58.5% 0.233 277.117),
+        oklch(67.3% 0.182 276.935)
+      ) padding-box,
+      conic-gradient(
+        from var(--border-angle),
+        oklch(45.7% 0.24 277.023 / 0.48) 80%, /* 600 */
+        oklch(39.8% 0.195 277.366) 86%, /* 700 */
+        oklch(35.9% 0.144 278.697) 90%,   /* 800 */
+        oklch(39.8% 0.195 277.366) 94%, /* 700 */
+        oklch(45.7% 0.24 277.023)     /* 600 */
+      ) border-box;
+  }
+
+  .project-card {
+    background:
+      linear-gradient(
+        90deg,
+        white,
+        white
+      ) padding-box;
+  }
+
+  .project-card:hover {
+    background:
+      linear-gradient(
+        90deg,
+        white,
+        white
+      ) padding-box,
+      conic-gradient(
+        from var(--border-angle),
+        oklch(92.9% 0.013 255.508 / 0.48) 80%, /* 200 */
+        oklch(92.9% 0.013 255.508) 86%, /* 200 */
+        oklch(86.9% 0.022 252.894) 90%,   /* 300 */
+        oklch(92.9% 0.013 255.508) 94%, /* 200 */
+        oklch(92.9% 0.013 255.508)     /* 200 */
+      ) border-box;
+  }
+
+  .dark .project-card {
+        background:
+      linear-gradient(
+        90deg,
+        oklch(27.9% 0.041 260.031),
+        oklch(27.9% 0.041 260.031)
+      ) padding-box;
+  }
+
+  .dark .project-card:hover {
+        background:
+      linear-gradient(
+        90deg,
+        oklch(27.9% 0.041 260.031),
+        oklch(27.9% 0.041 260.031)
+      ) padding-box,
+      conic-gradient(
+        from var(--border-angle),
+        oklch(37.2% 0.044 257.287 / 0.48) 80%, /* 700 */
+        oklch(44.6% 0.043 257.281) 86%, /* 600 */
+        oklch(70.4% 0.04 256.788) 90%,   /* 400 */
+        oklch(44.6% 0.043 257.281) 94%, /* 600 */
+        oklch(37.2% 0.044 257.287)    /* 700 */
+      ) border-box;
+  }
+
   @keyframes caret {
     0%, 49% { opacity: 1; }
     50%, 100% { opacity: 0; }
@@ -41,9 +147,16 @@ display: none
   }
 }
 
-/* .reveal-hero {
-  @apply transition-all duration-300 ease-out;
-} */
+.reveal-hero {
+  transition-property: opacity;
+  transition-duration: 300ms;
+}
+
+@property --border-angle {
+    inherits: false;
+    initial-value: 0deg;
+    syntax: '<angle>';
+}
 
 
 /* make swiper carousel moves contantly */

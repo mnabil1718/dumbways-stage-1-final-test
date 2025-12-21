@@ -16,6 +16,7 @@ const mobileToggle = document.getElementById('mobile-toggle');
 const navbarToggle = document.getElementById('navbar-toggle');
 const reveals = document.querySelectorAll(".reveal");
 
+
 function openMobileNav() {
   document.documentElement.style.overflow = 'hidden';
   overlay.classList.remove('opacity-0', 'pointer-events-none');
@@ -59,11 +60,11 @@ function type(text, container, caret, speed = 120) {
 
 
 
-setTimeout(() => type(headline, headlineContainer, headlineCaret, 50), 1000);
-setTimeout(() => type(subtitle, subtitleContainer, subtitleCaret, 40), 1900);
+setTimeout(() => type(headline, headlineContainer, headlineCaret, 50), 2000);
+setTimeout(() => type(subtitle, subtitleContainer, subtitleCaret, 40), 2900);
 setTimeout(() => {
   document.querySelectorAll('.reveal-hero').forEach(el => el.classList.remove('reveal-hero', 'opacity-0'));
-}, 2900);
+}, 4000);
 
 
 // .reveal observer
@@ -120,8 +121,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
   });
 });
-
-
 
 document.addEventListener("DOMContentLoaded", function () {
   const swiper = new Swiper(".tech-swiper", {
